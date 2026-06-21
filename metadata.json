@@ -1,0 +1,6 @@
+{
+  "name": "Luxe Lash Lounge",
+  "description": "Luxury eyelash extensions, lifts, and premium beauty treatments designed to enhance your natural glow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
